@@ -1,6 +1,6 @@
 {
- "version": "2.6",
- "apk": "LumenTV-2.6.apk",
- "size": 2529297,
- "notes": "- „Letzten Sender beim Start abspielen“ und „Sendernummern anzeigen“ öffnen jetzt ein Auswahlfenster (An / Aus)"
+ "version": "2.7",
+ "apk": "LumenTV-2.7.apk",
+ "size": 2596440,
+ "notes": "- Aufnahmen (sofort oder geplant im TV-Guide)\n- Live-TV pausieren und zurückspulen\n- Erinnerungen an Sendungen\n- Eigene Gruppen, Sender und Gruppen frei sortieren\n- Multi-View, Bild-in-Bild (Handy), Bildfrequenz anpassen\n- Backup, externer Player"
 }
