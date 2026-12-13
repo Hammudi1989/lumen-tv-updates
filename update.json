@@ -1,6 +1,6 @@
 {
- "version": "2.5",
- "apk": "LumenTV-2.5.apk",
- "size": 2528907,
- "notes": "- Einstellungen lassen sich wieder umschalten\n- Updates kommen jetzt direkt über die App"
+ "version": "2.6",
+ "apk": "LumenTV-2.6.apk",
+ "size": 2529297,
+ "notes": "- „Letzten Sender beim Start abspielen“ und „Sendernummern anzeigen“ öffnen jetzt ein Auswahlfenster (An / Aus)"
 }
